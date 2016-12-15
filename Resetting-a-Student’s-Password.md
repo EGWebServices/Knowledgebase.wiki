@@ -1,5 +1,3 @@
-# Resetting a Student’s Password
-
 Occasionally, it is necessary for coaches to reset a student’s account password on their behalf. This article will describe the steps to follow when you need to do this.
 
 [Image: https://eduguide.quip.com/-/blob/EPYAAAwKaIG/6awzfZ0rw9lyoC-DxD2Rpg]
