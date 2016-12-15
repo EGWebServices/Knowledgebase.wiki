@@ -1,7 +1,7 @@
 
 Question: My students often forget their username and/or password. What is the best way for me to look them up?
 
-# Answer:
+## Answer:
 
 Coaches can look up their members’ username and password from the Member Management page. You would want to begin by navigating to the member management page and searching for the student's name.
 
